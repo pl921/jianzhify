@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>剪纸精品作品展示</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 本页专属布局样式 */
+        .work-area {
+            margin-bottom: 60px;
+        }
+        .area-title {
+            font-size: 24px;
+            color: #c71c2c;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #f3d5d8;
+            margin-bottom: 25px;
+        }
+        .area-desc {
+            color: #666;
+            margin-bottom: 20px;
+            padding-left: 10px;
+        }
+        /* 主打作品布局 */
+        .main-work {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 30px;
+            background: #fff;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+            align-items: center;
+        }
+        .main-work-img img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .main-work-info h4 {
+            font-size: 22px;
+            color: #c71c2c;
+            margin-bottom: 15px;
+        }
+        .tag {
+            display: inline-block;
+            background: #c71c2c;
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-right: 8px;
+            margin-bottom: 15px;
+        }
+        /* 常规作品网格 */
+        .normal-work-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        .work-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+        .work-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        }
+        .work-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .work-card-text {
+            padding: 18px;
+        }
+        .work-card-text h5 {
+            color: #b01826;
+            margin-bottom: 8px;
+        }
+        /* 响应式适配 */
+        @media (max-width: 992px) {
+            .normal-work-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .main-work {
+                grid-template-columns: 1fr;
+            }
+            .normal-work-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="nav-box">
+    <div class="nav-inner">
+        <div class="logo">中华剪纸非遗文化</div>
+        <div class="hamburger" id="hamburgerBtn">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="intro.html">剪纸介绍</a></li>
+            <li><a href="work.html">剪纸作品</a></li>
+            <li><a href="people.html">剪纸传承人</a></li>
+            <li><a href="message.html">留言互动</a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="container">
+    <h2 class="title">经典剪纸艺术作品展示</h2>
+
+    <!-- 第一展区：精品主打作品 -->
+    <div class="work-area">
+        <h3 class="area-title">🏆 典藏精品 · 代表作</h3>
+        <p class="area-desc">汇集技艺顶尖、知名度最高的经典剪纸大作，代表传统剪纸最高工艺水平</p>
+
+        <div class="main-work">
+            <div class="main-work-img">
+                <img src="img/34.png" alt="龙凤吉祥剪纸" loading="lazy">
+            </div>
+            <div class="main-work-info">
+                <span class="tag">高阶技艺</span>
+                <span class="tag">传统祥瑞</span>
+                <h4>龙凤呈祥剪纸</h4>
+                <p>本作品为剪纸高阶代表作，整体构图大气庄重，纹样繁复精细，镂空层次丰富。龙凤组合是中国传统吉祥符号，象征国泰民安、吉祥如意，多用于大型展览与民俗盛典展示，是剪纸艺术中极具分量的经典之作。</p>
+                <p>整幅作品讲究线条一气呵成，考验创作者多年功底，是南北剪纸流派共同推崇的经典题材。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第二展区：民俗传统作品 -->
+    <div class="work-area">
+        <h3 class="area-title">🧧 民俗传统 · 生活剪纸</h3>
+        <p class="area-desc">流传于民间、融入日常节庆婚嫁的剪纸样式，烟火气息浓厚，寓意吉祥美满</p>
+
+        <div class="normal-work-grid">
+            <div class="work-card">
+                <img src="img/31.png" loading="lazy">
+                <div class="work-card-text">
+                    <h5>生肖剪纸系列</h5>
+                    <p>十二属相造型灵动可爱，线条简洁流畅，是民间普及率最高的剪纸品类。</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="img/32.png" loading="lazy">
+                <div class="work-card-text">
+                    <h5>喜庆双喜剪纸</h5>
+                    <p>婚嫁专用喜字剪纸，纹样精美繁复，寓意新婚美满、百年好合。</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="img/33.png" loading="lazy">
+                <div class="work-card-text">
+                    <h5>花鸟窗花剪纸</h5>
+                    <p>梅兰竹菊搭配花鸟纹样，镂空细腻，是春节必备的传统窗花。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三展区：创意现代作品 -->
+    <div class="work-area">
+        <h3 class="area-title">✨ 创新融合 · 现代剪纸</h3>
+        <p class="area-desc">传统技艺结合现代审美设计，适配当代装饰、文创、艺术创作等场景</p>
+
+        <div class="normal-work-grid">
+            <div class="work-card">
+                <img src="img/35.png" loading="lazy">
+                <div class="work-card-text">
+                    <h5>民俗人物剪纸</h5>
+                    <p>还原民间生活场景，叙事性强，兼具观赏与民俗研究价值。</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="img/36.png" loading="lazy">
+                <div class="work-card-text">
+                    <h5>新式创意剪纸</h5>
+                    <p>传统技法融合潮流设计，样式新颖，适用于文创、家居装饰。</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="img/11.png" loading="lazy">
+                <div class="work-card-text">
+                    <h5>组合纹样剪纸</h5>
+                    <p>多元素融合创作，风格简约大气，符合现代大众审美。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    剪纸非遗文化传承网站 ©2026 非遗保护与文化传承
+</div>
+<button id="backTop" class="back-top">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
